@@ -11,8 +11,8 @@ Use SSH:
 I would recommend using SSH over HTTPS for collaborators.
 
 ### HTTPS VS. SSH:
-Using HTTPS is easy, but you need to enter your account information everytime you use git push.  
+Using HTTPS is easy, but you need to enter your account information every time you use git push.  
 Using SSH is complicated at the beginning, but later you can easily git push without entering account information.
 
-Follow the instraction to connect to GitHub with SSH:  
-https://docs.github.com/en/free-pro-team@latest/github/``authenticating-to-github/connecting-to-github-with-ssh
+Follow the instruction to connect to GitHub with SSH:  
+https://docs.github.com/en/free-pro-team@latest/github/authenticating-to-github/connecting-to-github-with-ssh

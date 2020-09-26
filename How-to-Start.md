@@ -16,3 +16,11 @@ Using SSH is complicated at the beginning, but later you can easily git push wit
 
 Follow the instruction to connect to GitHub with SSH:  
 https://docs.github.com/en/free-pro-team@latest/github/authenticating-to-github/connecting-to-github-with-ssh
+
+## Install dependencies
+MySQL 8.0.21  
+> For macOS:
+
+>     brew install mysql
+
+> For other OS: https://dev.mysql.com/doc/refman/8.0/en/installing.html
